@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" role="img" aria-label="Technology 5.98 million; Furniture 5.18 million; Office Supplies 3.75 million">
+<rect width="1000" height="560" fill="#f5f8fa"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#142b3c">
+<text x="50" y="65" font-weight="bold" font-size="31">Sales by product category</text>
+<text x="50" y="105" fill="#536979" font-size="19">KMS SQL case study · 2009–2012</text>
+<g font-size="24" font-weight="600"><text x="50" y="187">Technology</text><text x="50" y="287">Furniture</text><text x="50" y="387">Office Supplies</text></g>
+<rect x="50" y="206" width="797.9" height="25" rx="6" fill="#087b70"/><rect x="50" y="306" width="690.5" height="25" rx="6" fill="#408d85"/><rect x="50" y="406" width="500.4" height="25" rx="6" fill="#83aea7"/>
+<g font-size="23" font-weight="bold" text-anchor="end"><text x="950" y="228">5.98M</text><text x="950" y="328">5.18M</text><text x="950" y="428">3.75M</text></g>
+<path d="M50 473 H950" stroke="#d6e0e5"/>
+<text x="50" y="512" fill="#536979" font-size="17">Visualised from the aggregate SQL output in the original project README.</text>
+</g>
+</svg>

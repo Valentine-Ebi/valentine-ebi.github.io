@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Kultra Mega Stores: SQL Server analysis of historical sales, returns and shipping.">
+<title>Valentine Ebi | Kultra Mega Stores Sales Analysis</title>
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+</head>
+<body class="page-inner page-projects case-page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="header"><div class="wrap nav">
+<a class="brand" href="index.html"><span class="logo">VE<span>.</span></span><span>Valentine Ebi<small>DATA &amp; ANALYTICS</small></span></a>
+<nav id="navigation" aria-label="Main navigation"><a href="index.html">Home</a><a href="about.html">About me</a><a href="skills.html">Technical skills</a><a href="projects.html" aria-current="page">Projects</a><a href="experience.html">Work experience</a><a href="certifications.html">Certifications</a><a href="services.html">Services</a><a href="resume.html">Resume</a><a href="contact.html" class="nav-contact">Contact</a></nav><button class="menu" type="button" aria-controls="navigation" aria-expanded="false">Menu <span aria-hidden="true">☰</span></button>
+</div></header>
+<main id="main"><section class="section wrap" id="case-study">
+<a class="case-back" href="projects.html">← All projects</a>
+<div class="section-heading"><h1>Kultra Mega Stores Sales Analysis</h1><p class="case-intro">A Digital SkillUp Africa course case study using historical order records (2009–2012) to examine sales performance, customer segments, returns and shipping choices.</p><div class="tags"><span>SQL Server</span><span>SSMS</span><span>Aggregations</span><span>Joins</span></div></div>
+<div class="case-hero"><figure class="case-figure"><a href="assets/projects/kms_category_sales.svg" target="_blank" rel="noopener"><img src="assets/projects/kms_category_sales.svg" alt="Sales by category derived from published SQL output: Technology 5.98M, Furniture 5.18M and Office Supplies 3.75M"></a><figcaption>Aggregate sales results visualised from the actual SQL query output in the original repository. No machine or account identifiers are included.</figcaption></figure><div><div class="case-metric-box"><div><strong>14.92M</strong><span>Total sales (dataset units)</span></div><div><strong>1.54M</strong><span>Total profit (dataset units)</span></div><div><strong>8,399</strong><span>Order records</span></div><div><strong>5.98M</strong><span>Technology sales</span></div></div><p class="case-side-note">Figures rounded from the published SQL query output. The record count is COUNT(Order_ID), not necessarily a distinct-order count.</p></div></div>
+<div class="case-detail-grid"><article><h2>Problem and objective</h2><p>Identify the highest-performing products and regions, understand customer behaviour and investigate whether shipping methods align with order urgency.</p></article><article><h2>Methodology</h2><ul><li>Corrected data types in SQL Server and reviewed missing values in numeric fields.</li><li>Used grouped queries and ranking to compare sales, customers and shipping cost.</li><li>Joined sales and order-status records by order ID to identify returns.</li></ul></article><article><h2>Key findings</h2><p>Technology has the largest reported category sales, followed by Furniture and Office Supplies. The shipping queries identified cases where premium air shipping was used for low-priority orders and truck delivery for critical orders.</p></article><article><h2>Recommendations</h2><p>Review shipping policies against urgency and delivery cost, target lower-performing customer segments and validate the impact of missing-value treatment. This is a historical course dataset, not observed savings.</p></article></div>
+<div class="case-cta"><a class="btn primary" href="https://github.com/Valentine-Ebi/KMS-SALES-PERFORMANCE-ANALYSIS" target="_blank" rel="noopener">View full project on GitHub ↗</a><a class="btn outline" href="projects.html">Back to projects</a></div>
+</section></main><footer><div class="wrap"><span>© 2026 Valentine Ebi</span><span>DATA ANALYTICS · BUSINESS INTELLIGENCE · APPLIED ML</span><a href="index.html">Home ↑</a></div></footer>
+<script src="assets/js/main.js"></script>
+</body></html>
